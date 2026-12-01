@@ -14,4 +14,10 @@ public partial class YarnVariables : Yarn.Unity.InMemoryVariableStorage, Yarn.Un
         set => this.SetValue<float>("$likeness", value);
     }
 
+    // Accessor for Bool $friendApproves
+    public bool FriendApproves {
+        get => this.GetValueOrDefault<bool>("$friendApproves");
+        set => this.SetValue<bool>("$friendApproves", value);
+    }
+
 }

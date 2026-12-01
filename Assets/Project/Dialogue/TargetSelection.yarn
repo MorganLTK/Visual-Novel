@@ -2,6 +2,7 @@
 ---
 <<declare $target to "none">>
 <<declare $likeness = 0>>
+<<declare $friendApproves to true >>
 
 Who would you like to pursue?
 
@@ -16,7 +17,7 @@ Boss: So you've chosen {$target}.
 <<set $likeness to 0>>
     
 <<if $target == "Nerd">>
-    <<jump NerdBeginning>>
+    <<jump NerdEnd>>
 <<endif>>
 
 <<jump FirstInteraction>>

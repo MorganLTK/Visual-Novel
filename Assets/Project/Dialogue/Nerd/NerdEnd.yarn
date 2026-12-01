@@ -1,0 +1,90 @@
+﻿title: NerdEnd
+---
+
+After the show, and the unfortunate encounter with B, you and <s>Percy</s> the target, walk around town for a while.
+You were so engrossed in your conversation with the target that you lost track of time.
+
+Looking at your watch, you see it's already late in the evening.
+
+You almost feel disappointed that your time is almost up with Percy
+
+->I don’t want it to end just yet.
+
+Percy: Oh look! The stars are coming out
+
+You look up at the sky, at first, you couldn’t see anything but slowly your eyes start to catch small twinkles of light coming from the ombre fading sky.  
+
+-> Wanna get out of these bright lights?
+
+Percy: What do you mean?
+
+-> To see the stars better
+
+Without a second thought, you grab his hand and start walking out of the square. After a minute of walking, you find yourselves deep in a farmer’s field, no lights or sound bother you.  
+<i>This is the perfect spot to complete the mission</i>
+
+Its secluded, quiet. You have all the power to do it now, but something stops you.  Percy walks in front of you, his eyes are cast on the sky.  
+
+<i>It’s so peaceful out here, I wish it could stay like this forever.</i>
+
+...
+
+Percy: You know, it’s been a while since I’ve had a day like this. Normally, it’s just me.
+
+<i>Same.</i>
+
+Percy: I’ve known I’m different my whole life, anything I did that wasn’t the status quo, I was made aware, ridiculed even.
+Percy: Eventually I got tired of it and just stopped. I stopped sharing, stopped being near others. I became an outcast, a cold-hearted freak, the only friend that saw past that barrier was B... and you.
+
+<i>Percy actually cares for me</i> you realize
+<i>Your whole life was dedication to becoming an assassin. Every waking moment you spent training and preparing for missions.</i>
+<i>This is all you've ever known</i>
+<i>But what if you don’t want to do that anymore?</i>
+Your thoughts spiral, Percy speaks up again 
+Percy: You saw me for me; you didn’t care that I overshared or seemed distant. Before today I’ve felt lost my entire life, but… now I’m found.
+He turns to you and time freezes.  
+<i>I have to carry out my mission, this might be the only chance I have.</i>
+<i>Can I really go through with this?</i>
+<i>What do I do..?</i>
+->Kill Your Target
+    Your heart hardens, mind made up.
+    You start to step closer to the target grabbing your dagger from behind your back.
+    Heart hammering in your chest, you walk close enough to touch.
+    You feel his eyes on you, shame buries itself in your gut. 
+    ->I'm sorry
+        He doesn’t have time to react before you stab your dagger into the side of his throat. He’s eyes widen in shock; a single gurgle is the only sound he makes before he falls limp onto the grass.
+        You stand there for a moment, watching the blood pool around him.  
+        <<if !$friendApproves >>
+        Suddenly you hear shouts, looking around you see multiple figures running toward you.  
+        Unkown: Percy!
+        In your distraction someone comes up behind you and knocks you to the ground.  
+        Officer: Stop. You're under arrest.
+        ->Fight
+            You shift your arms out of the way and elbow the figure pinning you down. You scramble to your feet and scan frantically looking for an exit, but you're surrounded.  
+            B: Give it up...
+            You hear multiple clicks of guns all around you. 
+            <i>No way out</i>
+            You sigh defeated as you bring your hands up. 
+            B: How could you? I never trusted you since the beginning, but I never imagined you would do something like this. If only I had acted sooner...
+            B turns and walks away as guards grab your hands and pin them behind you. The last thing you see before you're hauled off is B laying a white sheet over the target.  
+        ->Give Up
+            Guilt rips through you, you raise your hands in defeat, you feel your hands pull behind you and get locked together. 
+            You are lead away from the scene, with one last look behind you see is B laying a white sheet over the target.    
+        <<endif>>
+        <<if $friendApproves>>
+            You gaze up into the night, bottling up your emotions. You are a weapon, and you always will be.
+            You look at the dead target, and start digging his grave.
+        <<endif>>
+->I Choose Percy
+    You: I’ve lived my life similarly, isolated, alone and devoted to my studies. I was raised to be that way, but you showed me something more than being what they raised me to be.
+    You: For the first time in my life, I felt free.
+    You walk closer to Percy your gaze fixed on the stars above. You move beside him and grab his hand. You feel the warmth of his fills you with pride of your decision.  
+    Percy: I’m glad you found me
+    You: Me too
+->Abandon Mission
+    Your whole life has been someone else's choices
+    You: No one gets to control us...
+    Percy turns around, before he could respond you speak up  
+    You: I’m done letting others control me, I want to make my own decisions. Thank you for showing me the world and opening my eyes.
+    <i>My own journey starts now</i>
+===
