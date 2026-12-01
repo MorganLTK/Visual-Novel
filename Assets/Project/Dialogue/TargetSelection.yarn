@@ -3,18 +3,15 @@
 <<declare $target to "none">>
 <<declare $likeness = 0>>
 
+<<show_profiles TargetSelectionPanel>>
+
 Who would you like to pursue?
 
--> Nerd
-    <<set $target to "Nerd">>
--> Target2
-    <<set $target to "target2">>
--> Target3
-    <<set $target to "target3">>
+<<select_target TargetSelectionPanel>>
 
 Boss: So you've chosen {$target}.
 <<set $likeness to 0>>
-    
+
 <<if $target == "Nerd">>
     <<jump NerdBeginning>>
 <<endif>>
