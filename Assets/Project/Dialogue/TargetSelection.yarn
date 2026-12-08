@@ -13,8 +13,8 @@ Who would you like to pursue?
 Boss: So you've chosen {$target}.
 <<set $likeness to 0>>
 
-<<if $target == "Nerd">>
-    <<jump NerdEnd>>
+<<if $target == "Percy">>
+    <<jump NerdBeginning>>
 <<endif>>
 
 <<jump FirstInteraction>>

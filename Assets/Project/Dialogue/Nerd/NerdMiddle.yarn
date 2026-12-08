@@ -1,27 +1,44 @@
 ﻿title: NerdMiddle
 ---
+<<fade_in ScreenEffects>>
 The next day arrives. 
+
+<<enter Percy left>>
+
 You meet up with the target at 11:30 and get to your seats. The show starts at exactly 12pm and runs to about 2.
 You did some brief research on the show before you came. It's the story of the gods  
+
+<<exit Percy left>>
 
 The story goes by.
 Years before our world came, there were 10. These 10 controlled the balance of life for entries in perfect harmony. Until 2 grew tired and decided to cause chaos instead. 
 Then a bunch of wars happened, blah, blah, blah.  
 Personally, you have your own beliefs, but it was interesting to learn about others’ beliefs. 
 The show ends, and the target and you get up to leave. 
+
+<<enter Percy left>>
+
 {$target}:What did you think of the show?
 ->Good!
     <<set $likeness to $likeness + 5>>
 ->Boring
     <<set $likeness to $likeness - 5>>
 
-Unkown: PERCEY!!!
+???: PERCEY!!!
 
 You whip around, trying to spot who just shouted. 
 From the crowd you see someone coming your way.  
+
+<<flip Percy true>>
+
 {$target}:Is that B!?
 The target tilts his head as the women comes closer. 
 ->You know her?
+
+<<move Percy left>>
+<<enter B right>>
+<<move B right>>
+
 The woman has now broken through the crowd and is running towards you. 
 {$target}: Ya!
 
@@ -78,11 +95,11 @@ Damn it! You think. Mission is compromised; someone has seen you with the target
 
 ->Wave
     You give a small wave as the woman approaches you. She walks up and high fives the target.
-    unknown:Where have you been man! Haven’t seen you in a while.
+    B:Where have you been man! Haven’t seen you in a while.
     {$target}:I’ve been around
-    unknown: Still a loner I see. Whos your friend?
+    B:Still a loner I see. Whos your friend?
     The woman turns to you, looking you up and down.  
-    unknown:Whos this?
+    B:Whos this?
     ->Smile and introduce yourself
         You: Hi, I’m (Insert Player name).
         B: I'm B.
@@ -102,6 +119,11 @@ Damn it! You think. Mission is compromised; someone has seen you with the target
         B:Interesting
 
 B: Anyway, , I’ll let you get back to it. Have fun on your date!
+
+<<exit B right>>
+<<flip Percy false>>
+<<move Percy center>>
+
 You feel your face feel flushed as you watch the woman walk away. 
 
 ->Nice meeting you!

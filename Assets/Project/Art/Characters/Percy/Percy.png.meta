@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 54dd2a33ed785174f985f675e0e6b0ba
+guid: 2a705d72cb506c241b8d6ee9c6f21559
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9150249996543734819
-    second: Profile_Jock_0
+      213: 94711503687753992
+    second: Nerd_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Profile_Jock_0
+      name: Nerd_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 351
-        height: 477
+        width: 369
+        height: 493
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 324320a44e73cfe70800000000000000
-      internalID: 9150249996543734819
+      spriteID: 801a37d5c9b705100800000000000000
+      internalID: 94711503687753992
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Profile_Jock_0: 9150249996543734819
+      Nerd_0: 94711503687753992
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
