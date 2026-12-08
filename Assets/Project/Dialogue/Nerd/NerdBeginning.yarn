@@ -1,6 +1,8 @@
 ﻿title: NerdBeginning
 ---
 
+<<background BackgroundManager CompanyExterior>>
+
 The car pulls to a stop at Adventure Inc. 
 You exit the car and look around. 
 There are a handful of people entering the building, all of which are dressed formally. 
@@ -13,6 +15,11 @@ The alis you're going by tonight is
 
 You're a “Remote Finance worker, from a branch on the other side of the world”. 
 The security guard takes one look at you and passes back your badge signaling your entry.
+
+<<fade_out ScreenEffects>>
+<<background BackgroundManager CompanyParty>>
+<<fade_in ScreenEffects>>
+
 You walk in; light jazz music echoes through the tall ceilings. 
 You survey your surroundings, keeping an eye out for your target. 
 Unfortunately, there is a sea of people blocking your view. 
@@ -20,12 +27,14 @@ You decide to get to higher ground.
 
 You climb the nearest staircase, gazing down below,
 Theres to many people to search through,
- worry clings to your gut,
+worry clings to your gut,
 this can't be how your first mission ends.
 Worry clouds your mind as you reach the top of the stairs.
 Suddenly you collide with someone.  
 
 ->ah!
+
+<<shake ScreenEffects 25 0.3>>
 
 You topple over, falling over top the person you hit.
 
@@ -34,9 +43,10 @@ You topple over, falling over top the person you hit.
 ->Watch it!
 ->Hey!
 
-{$target}: ughhh...
+???: ughhh...
 
 You scrabble off the person and brush yourself off.  
+<<enter Percy left>>
 You look up to meet a pair of eyes that are familiar. 
 For a second, you forget your mission, and just stare.  
 
@@ -64,6 +74,7 @@ You notice there’s a book on the ground
         ->That’s cool!
         {$target}:ya. I guess
         The target turns to leave
+        <<exit Percy right>>
 -> Is that The World Before Us by John Doe?
     <<set $likeness to $likeness + 5>>
     The targets face lights up at the mention of the book title.  
@@ -76,6 +87,7 @@ You notice there’s a book on the ground
             The target pauses are taken aback from the sudden energy. 
             {$target}: Yah
             He goes to leave
+            <<exit Percy right>>
         -> Maybe I could borrow it from you!
             <<set $likeness to $likeness + 5>>
             The target just stares at you stunned. It's almost as if you just slapped him across the face.
@@ -84,7 +96,8 @@ You notice there’s a book on the ground
                 The targets face returns into a blank cold stare you can't quite shake.  
                 A few moments pass of silence before the target speaks up. 
                 {$target}:Watch where you're going next time
-             He goes to leave 
+                He goes to leave
+                <<exit Percy right>>
 ->What are you reading?
     {$target}:Oh! It’s about ancient civilizations and their religions. It studies the similarities of these cultures and sees if there is a link at all between them.
     The more the target talks, the more passion and knowledge he has. After a minute, he’s almost smiling. It's a complete 180 from the cold expression he has been wearing. 
@@ -92,8 +105,7 @@ You notice there’s a book on the ground
         He shyly looks at the book now in his hands with the comment. 
         {$target}: Yeah, it is...
         {$target}: Anyway, I should probably go
-        He goes to leave  
-
+        He goes to leave
         -> WAIT
             Before thinking you grab the targets arm. He spins to you caught off guard with sudden contact.  
             ->You wanna go for coffee?
@@ -106,6 +118,7 @@ You notice there’s a book on the ground
                             ->I'm (player name), nice to meet you
 
     You spend the rest of the night together talking about books and plays. By the end of the night, you arrange to meet at the theatre at 12 the next day. 
-
+    <<exit Percy right>>
+<<fade_out ScreenEffects>>
 <<jump NerdMiddle>>
 ===
