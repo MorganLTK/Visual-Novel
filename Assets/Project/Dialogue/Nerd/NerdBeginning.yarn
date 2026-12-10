@@ -4,6 +4,7 @@
 <<background BackgroundManager CompanyExterior>>
 
 The car pulls to a stop at Adventure Inc. 
+<<interact InteractionManager Kiss>>
 You exit the car and look around. 
 There are a handful of people entering the building, all of which are dressed formally. 
 This is an Adventure Inc company party to celebrate their new product, 
