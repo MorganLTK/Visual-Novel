@@ -78,9 +78,12 @@ He turns to you and time freezes.
 ->I Choose Percy
     You: I’ve lived my life similarly, isolated, alone and devoted to my studies. I was raised to be that way, but you showed me something more than being what they raised me to be.
     You: For the first time in my life, I felt free.
-    You walk closer to Percy your gaze fixed on the stars above. You move beside him and grab his hand. You feel the warmth of his fills you with pride of your decision.  
+    You walk closer to Percy your gaze fixed on the stars above. 
+    <<interact InteractionManager HoldHands>>
+    You move beside him and grab his hand. You feel the warmth of his fills you with pride of your decision.  
     Percy: I’m glad you found me
     You: Me too
+    <<interact InteractionManager Kiss>>
 ->Abandon Mission
     Your whole life has been someone else's choices
     You: No one gets to control us...

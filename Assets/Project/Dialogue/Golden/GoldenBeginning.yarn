@@ -36,7 +36,10 @@ The target grabs your hand and pulls herself up. You notice her outfit has all t
         ->Oh my name is (insertPlayerName) It’s nice to meet you.
         Target: Oh that’s a fun name! I’m ___
 ->Glad you're okay
-    Target: Ahhh don’t worry about it, I’m not that fragile! It takes more than a bump to take me down! If it were the ‘me’ of 5 years ago, then this would have been a different story. But I’m all better now and stronger too! I even stayed up for 72 hours straight one time, because I wanted to be the first person to buy the Taylor Sweep tickets! They made it nearly impossible to predict when the tickets would go on sale, so you could only buy them during a random timeframe. It’s better than someone buying all the tickets, then reselling them for crazy, or a lottery system. But man, it was tough staying awake.
+    Target: Ahhh don’t worry about it, I’m not that fragile! It takes more than a bump to take me down! 
+    Target: If it were the ‘me’ of 5 years ago, then this would have been a different story. 
+    Target: But I’m all better now and stronger too! I even stayed up for 72 hours straight one time, because I wanted to be the first person to buy the Taylor Sweep tickets!
+    Target: They made it nearly impossible to predict when the tickets would go on sale, so you could only buy them during a random timeframe. It’s better than someone buying all the tickets, then reselling them for crazy, or a lottery system. But man, it was tough staying awake.
     The random topic change caught you off guard. You’re not familiar with this Taylor Sweep person; your time in the underworld prevents such pleasantries.
     Target: What about you? Do you like Taylore Sweep??
     -> Not particularly, her type of music isn’t my thing.
