@@ -32,7 +32,7 @@ Tyson: Yeah
     You take a step, then another. Before you can take a third, your arm is grabbed, pulling you back. 
     You turn back to face the music. By now the woman is standing in front of you, arms crossed, staring into your soul. 
     B: Who's this?
-    ->I'm (insert player name)
+    ->I'm {$playerName}
         Gathering all your courage, you give a wave of your hand to say hello, hoping to not draw suspicion.
         B: Interesting.
         She looks you up and down almost like she is assessing you. 
@@ -55,7 +55,7 @@ Tyson: Yeah
     ->...
         B: hmm
         B: Who's this?
-        Tyson: This is (insert player name). We met at the company party last night.
+        Tyson: This is {$playerName}. We met at the company party last night.
         B: Interesting. What do you do at the company?
         ->Finance
         ->I work with numbers
@@ -68,13 +68,13 @@ Tyson: Yeah
     B: Still a loner I see, Who's your friends?
     The woman turns to you, looking you up and down.  
     B: Who's this?
-    ->Hi, I'm (insert player name)
+    ->Hi, I'm {$playerName}
         B: I'm B.
         For a moment she just stares at you. 
     ->...
         B: hmm.
         B: Who's this?
-        Tyson: This is (insert player name). We met at the company party last night.
+        Tyson: This is {$playerName}. We met at the company party last night.
         B: Interesting. What do you do at the company?
         ->Finance
         ->I work with numbers

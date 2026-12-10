@@ -45,7 +45,7 @@ It's your target.
             He gestures to the hall below. You walk over to the ledge gasping at the sight below you. You see a sea of lights and people, everything moving around almost like twinkling stars in the sky.  
             ->Wow
                 Tyson:I'm Tyson by the way
-                ->I'm (insert player name)
+                ->I'm {$playerName}
                     Tyson: Well, anyway, enjoy the party 
 ->Thanks for the save
     Tyson: Yeah, no problem, anytime
@@ -59,13 +59,13 @@ It's your target.
             You find yourself starting to sway to the rhythm
             The target nods his head in understanding.  
             Tyson: I’m Tyson by the way
-            -> I'm (insert player name)
-                Tyson: Well, anyway, enjoy the party 
+            -> I'm {$playerName}
+                Target: Well, anyway, enjoy the party 
 ->You're sturdy
     The target looks away clearly uncomfortable  
     You: I-I mean you are like a wall. Wait, no, that's not right
     Your face starts to heat up from embarrassment.
-    -> I'm (insert player name)
+    -> I'm {$playerName}
         Tyson: Oh, I'm Tyson
         He shakes your hand. His grip borderlines on painful, however you school your features leaving no sign of weakness. 
         Tyson: Nice meeting you. Well, I better get back now

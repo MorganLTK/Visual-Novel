@@ -1,18 +1,36 @@
 ﻿title: GoldenMiddle
 ---
+
+<<fade_in ScreenEffects>>
 You meet the target at the café.
-The café is full of plants and comfy cushions. The smell of fresh espresso and deep chocolate brings warmth to you, a warmth that’s been missing for a long time.  
-You stand for a moment just taking it all in. The target pulls your arm, breaking you from the warmth. 
-She points to a corner spot with 2 empty chairs. You wander over as the target gets you a mocha. You aren’t sure what that is, but the target said it was good.  
-The target returns with 2 mugs filled with deep brown liquid and topped with whip cream. You try a bit and it’s the best thing you have ever tasted. After this mission is done, you should come back to this place.
+
+<<enter Lily left>>
+
+
+The café is full of plants and comfy cushions. 
+The smell of fresh espresso and deep chocolate
+brings warmth to you, a warmth that’s been missing for a long time.  
+
+You stand for a moment just taking it all in. 
+The target pulls your arm, breaking you from the warmth. 
+She points to a corner spot with 2 empty chairs. You wander over as the target gets you a mocha. 
+You aren’t sure what that is, but the target said it was good.  
+The target returns with 2 mugs filled with deep brown liquid and topped with whip cream. 
+You try a bit and it’s the best thing you have ever tasted. After this mission is done, you should come back to this place.
+
 Lily: “What do you think of it?
 -> Eh... It's okay
+    <<set $likeness to $likeness - 5>>
 -> Good
 -> Amazing
+    <<set $likeness to $likeness + 5>>
 
-A sudden shout distracts you from your thoughts. The target is waving at someone it appears. 
-Unknown: LILY!
-You whip around, trying to spot who just shouted. From the crowd you see someone coming your way.  
+???: LILY!
+A sudden shout distracts you from your thoughts. The target is waving at someone. 
+
+<<flip Lily true>>
+
+You whip around, trying to spot who shes waving to. From the crowd you see someone coming your way.  
 Lily: Is that B!?
 The target tilts her head as the women comes closer. 
 -> You know her?
@@ -26,7 +44,7 @@ Lily: Ya!
     You take a step, then another. Before you can take a third, your arm is grabbed, pulling you back. 
     You turn back to face the music. By now the woman is standing in front of you, arms crossed staring into your soul. 
     B: Who is this?
-        ->I'm (Insert player name)
+        ->I'm {$playerName}
             Gathering all your courage, you give a wave of your hand to say hello, hoping that she stops staring at you. 
             B: Interesting.
             She looks you up and down almost like she is assessing you. 
@@ -50,13 +68,11 @@ Lily: Ya!
         ->...
             B: hmm
             B: Who's this?
-            Lily: This is (insert player name). We met at the company party last night.
+            Lily: This is {$playerName}. We met at the company party last night.
             B: Interesting. What do you do at the company?
             ->Finance
             ->I work with numbers
             ->I work there 
-
-                B: Interesting.
 -> Wave
     You give a small wave as the woman approaches you. She walks up and high fives the target. 
     B: Where have you been man! Haven’t seen you in a while
@@ -64,25 +80,29 @@ Lily: Ya!
     B: Still a loner I see, Who's your friends?
     The woman turns to you, looking you up and down.  
     B: Who's this?
-    ->Hi, I'm (insert player name)
+    ->Hi, I'm {$playerName}
         B: I'm B.
         For a moment she just stares at you. 
     ->...
         B: hmm.
         B: Who's this?
-        Lily: This is (insert player name). We met at the company party last night.
+        Lily: This is {$playerName}. We met at the company party last night.
         B: Interesting. What do you do at the company?
         ->Finance
         ->I work with numbers
         ->I work there 
 
-            B: Interesting.
-
 B: Anyway, I’ll let you get back to it. Have fun on your date!
+
+
+<<exit B right>>
+<<flip Lily false>>
+<<move Lily center>>
 
 ->Nice meeting you!
 ->Bye
 ->...
 
+<<fade_out ScreenEffects>>
 <<jump GoldenEnd>>
 ===

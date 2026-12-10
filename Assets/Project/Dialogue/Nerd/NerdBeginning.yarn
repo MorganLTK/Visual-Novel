@@ -29,7 +29,7 @@ You climb the nearest staircase, gazing down below,
 Theres to many people to search through,
 worry clings to your gut,
 this can't be how your first mission ends.
-Worry clouds your mind as you reach the top of the stairs.
+Panic clouds your mind as you reach the top of the stairs.
 Suddenly you collide with someone.  
 
 ->ah!
@@ -106,19 +106,20 @@ You notice there’s a book on the ground
         {$target}: Yeah, it is...
         {$target}: Anyway, I should probably go
         He goes to leave
-        -> WAIT
-            Before thinking you grab the targets arm. He spins to you caught off guard with sudden contact.  
-            ->You wanna go for coffee?
-                {$target}:I’m not really a coffee drinker
-                ->Oh, ummm
-                    {$target}:Theres a theatre with a show on ancient civilizations though.
-                    ->Yes!
-                        {$target}:Yes!
-                        {$target}:Oh, where are my manners, I’m Percy.
-                            ->I'm (player name), nice to meet you
 
-    You spend the rest of the night together talking about books and plays. By the end of the night, you arrange to meet at the theatre at 12 the next day. 
-    <<exit Percy right>>
+-> WAIT
+    Before thinking you grab the targets arm. He spins to you caught off guard with sudden contact.  
+    ->You wanna go for coffee?
+        {$target}:I’m not really a coffee drinker
+        ->Oh, ummm
+            {$target}:Theres a theatre with a show on ancient civilizations though.
+            ->Yes!
+                {$target}:Yes!
+                {$target}:Oh, where are my manners, I’m Percy.
+                    ->I'm (player name), nice to meet you
+
+You spend the rest of the night together talking about books and plays. By the end of the night, you arrange to meet at the theatre at 12 the next day. 
+<<exit Percy right>>
 <<fade_out ScreenEffects>>
 <<jump NerdMiddle>>
 ===

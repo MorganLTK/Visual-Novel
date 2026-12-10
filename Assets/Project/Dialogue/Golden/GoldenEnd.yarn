@@ -2,13 +2,15 @@
 tags: 
 position: 70.59367179870605,159.00070571899414
 ---
-You didn’t realize how late it got when you left the cafe, looking at your watch, you see it is pretty late in the day. The whole day has been flying by so fast; you’ve had such a fun time with __.
-This is an example of a Yarn Spinner script. Write your dialogue here!
+<<fade_in ScreenEffects>>
+You didn’t realize how late it got when you left the cafe, looking at your watch, you see it is pretty late in the day.
+The whole day has been flying by so fast; you’ve had such a fun time with Lily.
+
 
 Lily: OMG I know where we are!!!
 -> Isn't this a back alley?
-Lily playfully slaps your shoulder
-Lily: Yes, however there's a really cool spot nearby
+    Lily playfully slaps your shoulder
+    Lily: Yes, however there's a really cool spot nearby
 -> I'm not sure about this
     Lily: Come on! It's gonna be fun, I promise.
 ->Okay, lead the way
@@ -17,32 +19,61 @@ Lily: Yes, however there's a really cool spot nearby
     Lily: Alright! This way!
 
 She leads you down the dark alley. Suddenly, she takes a sharp turn.
-Before you can catch your footing, she takes another turn. After a few more turns, you come to a stop.  
+Before you can catch your footing, she takes another turn. 
+After a few more turns, you come to a stop.  
 In between the houses there is a small nook decorated in fairy lights and cushions. It's a weird sight to see considering the location.
 -> How'd you discover this place
-Oh! A few years ago, I was exploring the area! I just kept walking, taking paths I’ve never been through before and then BOOM I found this place! I like to think of it as my own little spot.
+
+Oh! A few years ago, I was exploring the area! I just kept walking, taking paths I’ve never been through before and then 
+BOOM I found this place! I like to think of it as my own little spot.
+
 -> It’s quite a find
+
 She lends her head on your shoulders  
+
 Lily: You know, today has been the most fun I’ve had in a long time. Normally people tell me I’m too much. Too annoying, too loud, too spontaneous. 
 Lily: But you never did
 Lily: You stayed by my side, despite how I am. Plus, you didn’t treat me like a fragile little flower, so I’m glad that we’re able to spend time like this together.
+
 ->fragile?
-Lily: I was born with a condition that made me weak, so most of my childhood was spent in a hospital room. Everything I did would drain my energy way too fast, and if I did have the energy to play with the other kids, it wouldn’t last long.
+
+Lily: I was born with a condition that made me weak, so most of my childhood was spent in a hospital room. 
+Lily: Everything I did would drain my energy way too fast, and if I did have the energy to play with the other kids, it wouldn’t last long.
+
 <i>Nothing at all like my childhood. Long hours of studying, and practicing. The harsh punishments that would follow if I failed.</i> 
-Lily: “I would watch other kids play and make friends. When I tried to join, I was told that I was too weak. That I would slow down whatever game they were playing. I grew jealous at the other kids, how they could play without being exhausted, how they had the freedom to do whatever they wanted.
+
+Lily: I would watch other kids play and make friends. When I tried to join, I was told that I was too weak. 
+Lily: That I would slow down whatever game they were playing. 
+Lily: I grew jealous at the other kids, how they could play without being exhausted, how they had the freedom to do whatever they wanted.
+
 <i>Freedom, huh. I guess I never really had that either. Am I also jealous of others?</i>
-Lily: At some point I couldn’t take the isolation anymore and snuck out of my room. That’s when I met B, we bumped into each other in the hallway. Turns out she wanted to give me a visit after noticing me on the side. She was the very first friend I made back then; she was the first to not treat me like glass.
+
+Lily: At some point I couldn’t take the isolation anymore and snuck out of my room. 
+Lily: That’s when I met B, we bumped into each other in the hallway. Turns out she wanted to give me a visit after noticing me on the side. 
+Lily: She was the very first friend I made back then; she was the first to not treat me like glass.
+
 -> I guess you two are close?
-Lily: Yea! Eventually I started to get better, and B was right there to help me experience the life I missed out. Because of that I want to experience everything I can. To be honest everyone I’ve tried to befriend struggles to keep up with me.
+
+Lily: Yea! Eventually I started to get better, and B was right there to help me experience the life I missed out.
+
+Lily: Because of that I want to experience everything I can. To be honest everyone I’ve tried to befriend struggles to keep up with me.
+
 Lily: Everyone but you...
+
 <i> I've only spent one day with this person but it seems I've made a big impact on her life</i>
+
 Lily: That was a bit much, wasn’t it? I’ve never told anyone this before, let alone felt like this with someone, haha…
+
 She nervously looks at you. Her eyes fill with vulnerability and hope. Suddenly, she breaks eye contact.
+
 <i> Felt like... this? What is this?</i>
+
 Lily: You must be hungry, right? There is a cool food place nearby, I’ll get us something...
 She turns around the corner of the alley.
+
 <i> I can't forget my mission. But... what if... maybe there's more to life than following orders. Do I have a choice?</i>
 <i> My time is almost up. I better make this quick</i>
+
 A moment later Lily returns.
 She passes you what appears to be a loaf of bread on a stick.
 Walking up to her you reach for the food, your other hand moves to the hidden dagger in your boot. 
@@ -88,4 +119,6 @@ Walking up to her you reach for the food, your other hand moves to the hidden da
     You: The only thing I thought of was how to be who they wanted me to be, I’ve spent my life confined to their image. These past few days have been my only freedom; you’ve opened my eyes to how we can be more than what others perceived.
     You: I’m done letting others control me, I want to make my own decisions. Thank you for showing me the world and opening my eyes.
     With that, you leave Lily and to your own adventure.
+
+<<fade_out ScreenEffects>>
 ===
