@@ -16,6 +16,9 @@ Boss: So you've chosen {$target}.
 <<if $target == "Percy">>
     <<jump NerdBeginning>>
 <<endif>>
+<<if $target == "Tyson">>
+    <<jump JockBeginning>>
+<<endif>>
 <<if $target == "Lily">>
     <<jump GoldenBeginning>>
 <<endif>>
