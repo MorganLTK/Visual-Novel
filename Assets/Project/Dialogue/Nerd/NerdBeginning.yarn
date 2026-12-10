@@ -74,7 +74,6 @@ You notice there’s a book on the ground
         ->That’s cool!
         {$target}:ya. I guess
         The target turns to leave
-        <<exit Percy right>>
 -> Is that The World Before Us by John Doe?
     <<set $likeness to $likeness + 5>>
     The targets face lights up at the mention of the book title.  
@@ -87,7 +86,6 @@ You notice there’s a book on the ground
             The target pauses are taken aback from the sudden energy. 
             {$target}: Yah
             He goes to leave
-            <<exit Percy right>>
         -> Maybe I could borrow it from you!
             <<set $likeness to $likeness + 5>>
             The target just stares at you stunned. It's almost as if you just slapped him across the face.
@@ -97,7 +95,6 @@ You notice there’s a book on the ground
                 A few moments pass of silence before the target speaks up. 
                 {$target}:Watch where you're going next time
                 He goes to leave
-                <<exit Percy right>>
 ->What are you reading?
     {$target}:Oh! It’s about ancient civilizations and their religions. It studies the similarities of these cultures and sees if there is a link at all between them.
     The more the target talks, the more passion and knowledge he has. After a minute, he’s almost smiling. It's a complete 180 from the cold expression he has been wearing. 

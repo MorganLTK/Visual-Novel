@@ -1,7 +1,7 @@
 ﻿title: NerdEnd
 ---
+<<background BackgroundManager Town>>
 <<fade_in ScreenEffects>>
-
 After the show, and the unfortunate encounter with B, you and <s>Percy</s> the target, walk around town for a while.
 You were so engrossed in your conversation with the target that you lost track of time.
 
@@ -21,7 +21,11 @@ Percy: What do you mean?
 
 -> To see the stars better
 
-Without a second thought, you grab his hand and start walking out of the square. After a minute of walking, you find yourselves deep in a farmer’s field, no lights or sound bother you.  
+Without a second thought, you grab his hand and start walking out of the square.
+<<fade_out ScreenEffects>>
+<<background BackgroundManager Stargaze>>
+<<fade_in ScreenEffects>>
+After a minute of walking, you find yourselves deep in a farmer’s field, no lights or sound bother you.  
 <i>This is the perfect spot to complete the mission</i>
 
 Its secluded, quiet. You have all the power to do it now, but something stops you.  Percy walks in front of you, his eyes are cast on the sky.  
