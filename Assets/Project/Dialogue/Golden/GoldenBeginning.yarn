@@ -36,6 +36,7 @@ Suddenly you collide with someone.
 <<shake ScreenEffects 25 0.3>>
 Stranger: OMG, are you alright!??!
 ->Yeah, you?
+<<enter Lily left>>
 You look up to see if the stranger needs help up only to find yourself staring at your targets face. You just stand there with your hand half extended out as you grapple your luck. 
 Lily: Ya, I’m alright
 The target grabs your hand and pulls herself up. You notice her outfit has all these different pins and keychains. Many have different colors and shapes.
