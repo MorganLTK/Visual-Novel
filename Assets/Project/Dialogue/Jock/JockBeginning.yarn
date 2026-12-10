@@ -1,48 +1,64 @@
 title: JockBeginning
 ---
+
+<<background BackgroundManager CompanyExterior>>
+
 The car pulls to a stop at Adventure Inc. You exit the car and look around. There are a handful of people entering the building, all of which are dressed formally. This is an Adventure Inc company party to celebrate their new product,  
 
 You walk up to the door and hand over your forged employee card. The alis you're going by tonight is  (insert player name)
 
 You're a “Remote Finance worker, from a branch on the other side of the world”.
-The security guard takes one look at you and passes back your badge signaling your entry. You walk in; light jazz music echoes through the tall ceilings. 
+The security guard takes one look at you and passes back your badge signaling your entry.
+
+<<fade_out ScreenEffects>>
+<<background BackgroundManager CompanyParty>>
+<<fade_in ScreenEffects>>
+
+You walk in; light jazz music echoes through the tall ceilings. 
 You survey your surroundings, keeping an eye out for your target. Unfortunately, there is a sea of people blocking your view. You decide to get to higher ground. 
 You climb the nearest staircase, gazing down below. There's too many people to search through, worry clings to your gut, this can't be how your first mission ends. Panic clouds your mind as you reach the top of the stairs.  
 Suddenly you collide with someone.  
 
 ->WOAHHH
+
+<<shake ScreenEffects 25 0.3>>
+
 Instead of falling forward, you feel like you just collided with a brick wall and flew backwards. You try and steady yourself by taking a step back, however your foot only finds air. You start to fall down the stairs. At this point your hands are flailing to grasp something.  
 Suddenly a hand grabs yours and pulls you back up with remarkable ease.  
 Stranger: Easy there
 -> Thank you 
 Stranger: Are you okay?
-You look up to meet a pair of eyes that are familiar. For a second, you forget your mission, and just stare. 
+
+<<enter Tyson left>>
+
+You look up to meet a pair of eyes that are familiar.
+For a second, you forget your mission, and just stare. 
 You are abruptly jolted back into reality when you realize where you recognize those eyes. 
 It's your target. 
 ->oh uh-h
     The target looks at you funny as you try and make out words.  
-    Target: Be careful next time
+    Tyson: Be careful next time
     -> Yeah, sorry. Trying to find someone.
-        Target:In this crowd? There's like 1000 people here
+        Tyson:In this crowd? There's like 1000 people here
         ->Yeah, I was trying to get a better view.  
-        Target: Well then let me welcome you to the best view in the house
+        Tyson: Well then let me welcome you to the best view in the house
             He gestures to the hall below. You walk over to the ledge gasping at the sight below you. You see a sea of lights and people, everything moving around almost like twinkling stars in the sky.  
             ->Wow
-                Target:I'm Tyson by the way
+                Tyson:I'm Tyson by the way
                 ->I'm {$playerName}
-                    Target: Well, anyway, enjoy the party 
+                    Tyson: Well, anyway, enjoy the party 
 ->Thanks for the save
-    Target: Yeah, no problem, anytime
+    Tyson: Yeah, no problem, anytime
     Theres an awkward silence as you figure out what to say next. Before you can keep the conversation going you hear him say 
-    Target: Cool party, eh? They got some nice live music.
+    Tyson: Cool party, eh? They got some nice live music.
     -> Y-yeah!
         The band has been playing some nice jazz music from downstairs.  
         The tune is soft, as if dancing on the water. It almost brings you back to a time where you could enjoy such things. 
-        Target: You know this song?
+        Tyson: You know this song?
         ->No, just brings me back
             You find yourself starting to sway to the rhythm
             The target nods his head in understanding.  
-            Target: I’m Tyson by the way
+            Tyson: I’m Tyson by the way
             -> I'm {$playerName}
                 Target: Well, anyway, enjoy the party 
 ->You're sturdy
@@ -50,26 +66,28 @@ It's your target.
     You: I-I mean you are like a wall. Wait, no, that's not right
     Your face starts to heat up from embarrassment.
     -> I'm {$playerName}
-        Target: Oh, I'm Tyson
+        Tyson: Oh, I'm Tyson
         He shakes your hand. His grip borderlines on painful, however you school your features leaving no sign of weakness. 
-        Target: Nice meeting you. Well, I better get back now
+        Tyson: Nice meeting you. Well, I better get back now
 
 
 ->Wait
     Before thinking you grab the targets arm. He spins to you caught off guard with sudden contact.  
     ->You wanna go for coffee sometime?
-        Target: Uh, I’m not really a coffee drinker
+        Tyson: Uh, I’m not really a coffee drinker
         -> Oh, umm
-            Target: I kinda like walking in the park. You?
+            Tyson: I kinda like walking in the park. You?
             -> Yes!
     ->Theres a nice park nearby
         The targets face lights up with the question. 
-        Target: I like parks
+        Tyson: I like parks
     ->There's a cool theatre nearby 
         The target gives you a weird look 
-        Target: Not the biggest fan of theatre.
-        Target: But the park nearby is nice, wanna go there?
+        Tyson: Not the biggest fan of theatre.
+        Tyson: But the park nearby is nice, wanna go there?
         -> Yes!
         
+<<exit Tyson right>>
+<<fade_out ScreenEffects>>
 <<jump JockMiddle>>
 ===
