@@ -3,7 +3,7 @@
 <<declare $target to "none">>
 <<declare $likeness = 0>>
 <<declare $friendApproves to true >>
-
+<<declare $playerName to "playerName">>
 <<show_profiles TargetSelectionPanel>>
 
 Who would you like to pursue?

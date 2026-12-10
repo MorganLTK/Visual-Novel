@@ -115,7 +115,7 @@ You notice there’s a book on the ground
                     ->Yes!
                         {$target}:Yes!
                         {$target}:Oh, where are my manners, I’m Percy.
-                            ->I'm (player name), nice to meet you
+                            ->I'm {$playerName}, nice to meet you
 
     You spend the rest of the night together talking about books and plays. By the end of the night, you arrange to meet at the theatre at 12 the next day. 
     <<exit Percy right>>
