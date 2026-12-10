@@ -1,5 +1,6 @@
 ﻿title: NerdEnd
 ---
+<<fade_in ScreenEffects>>
 
 After the show, and the unfortunate encounter with B, you and <s>Percy</s> the target, walk around town for a while.
 You were so engrossed in your conversation with the target that you lost track of time.
@@ -90,4 +91,6 @@ He turns to you and time freezes.
     Percy turns around, before he could respond you speak up  
     You: I’m done letting others control me, I want to make my own decisions. Thank you for showing me the world and opening my eyes.
     <i>My own journey starts now</i>
+
+<<fade_out ScreenEffects>>
 ===

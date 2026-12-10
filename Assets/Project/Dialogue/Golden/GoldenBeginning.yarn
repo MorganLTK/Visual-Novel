@@ -2,25 +2,45 @@
 ---
 Beginning 
 
-The car pulls to a stop at Adventure Inc. You exit the car and look around. There are a handful of people entering the building, all of which are dressed formally. This is an Adventure Inc company party to celebrate their new product,  
+<<background BackgroundManager CompanyExterior>>
+
+The car pulls to a stop at Adventure Inc. 
+You exit the car and look around. 
+There are a handful of people entering the building, all of which are dressed formally. 
+This is an Adventure Inc company party to celebrate their new product,  
 
 <i>whatever that is...</i>
 
-You walk up to the door and hand over your forged employee card. The alias you're going by tonight is  
-(put user name input here)
+You walk up to the door and hand over your forged employee card. 
+The alias you're going by tonight is  
 
 You're a “Remote Finance worker, from a branch on the other side of the world”.  
-The security guard takes one look at you and passes back your badge signaling your entry. You walk in; light jazz music echoes through the tall ceilings. 
-You survey your surroundings, keeping an eye out for your target. Unfortunately, there is a sea of people blocking your view. You decide to get to higher ground. 
-You climb the nearest staircase, gazing down below, there’s too many people to search through, worry clings to your gut. This can't be how your first mission ends. Worry clouds your mind as you reach the top of the stairs.  
+The security guard takes one look at you and passes back your badge signaling your entry.
+
+<<fade_out ScreenEffects>>
+<<background BackgroundManager CompanyParty>>
+<<fade_in ScreenEffects>>
+
+You walk in; light jazz music echoes through the tall ceilings. 
+You survey your surroundings, keeping an eye out for your target. 
+Unfortunately, there is a sea of people blocking your view. 
+You decide to get to higher ground. 
+
+You climb the nearest staircase, gazing down below, 
+there’s too many people to search through, 
+worry clings to your gut. 
+This can't be how your first mission ends. 
+Panic clouds your mind as you reach the top of the stairs.  
 Suddenly you collide with someone.   
 
+<<shake ScreenEffects 25 0.3>>
 Stranger: OMG, are you alright!??!
 ->Yeah, you?
 You look up to see if the stranger needs help up only to find yourself staring at your targets face. You just stand there with your hand half extended out as you grapple your luck. 
 Lily: Ya, I’m alright
 The target grabs your hand and pulls herself up. You notice her outfit has all these different pins and keychains. Many have different colors and shapes.
 ->Cool keychains
+    <<set $likeness to $likeness + 5>>
     Lily: Thanks you think so?! Some of them are my characters from this game I play or my favorite shows. And then I have this!
     She turns the bag around, revealing a plush keychain of a small white bird. The fluffy 	bird reminds you of a cotton ball. 
     Lily: Tada! The main star of this bag, the Long-tailed Cottonpuff! It’s one of my favorite birds and this specific species can only be found in the Eastern Kingdom. 	My friend got this for me when she went on a trip over there.
@@ -58,6 +78,6 @@ The target grabs your hand and pulls herself up. You notice her outfit has all t
                 The target gives you a weird look
                 Lily: “I’ll be honest; the theatre isn’t really my thing. None of the shows interest me, and even if they did, I find it tough to stay seated for a long time. But there is this cafe near the theatre we can go to! They just opened and I’ve been wanting to try this one drink!
                     -> Yes!
-
+<<fade_out ScreenEffects>>
 <<jump GoldenMiddle>>
 ===

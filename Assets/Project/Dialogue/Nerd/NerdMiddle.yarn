@@ -118,5 +118,6 @@ You feel your face feel flushed as you watch the woman walk away.
 ->...
     You turn around wanting to get as far away from B, the target follows close behind you.  
 
+<<fade_out ScreenEffects>>
 <<jump NerdEnd>>
 ===
