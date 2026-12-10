@@ -114,6 +114,13 @@ You notice there’s a book on the ground
                 {$target}:Yes!
                 {$target}:Oh, where are my manners, I’m Percy.
                     ->I'm (player name), nice to meet you
+    -> If you like ancient civilizations, have you been to this new theatre? 
+            The targets face lights up with the question.  
+    -> Uhhhh wanna go to the park with me?
+        The target gives you a weird look   
+        Percy: Parks are not my cup of tea” he pauses, you can almost see the weight of his next question in his head  
+        Percy: “Theres a theatre with a show on ancient civilizations though” he adds quietly. 
+        -> Yes!
 
 You spend the rest of the night together talking about books and plays. By the end of the night, you arrange to meet at the theatre at 12 the next day. 
 <<exit Percy right>>

@@ -14,7 +14,7 @@ Boss: So you've chosen {$target}.
 <<set $likeness to 0>>
 
 <<if $target == "Percy">>
-    <<jump NerdEnd>>
+    <<jump NerdBeginning>>
 <<endif>>
 <<if $target == "Tyson">>
     <<jump JockBeginning>>
