@@ -20,4 +20,10 @@ public partial class YarnVariables : Yarn.Unity.InMemoryVariableStorage, Yarn.Un
         set => this.SetValue<bool>("$friendApproves", value);
     }
 
+    // Accessor for String $playerName
+    public string PlayerName {
+        get => this.GetValueOrDefault<string>("$playerName");
+        set => this.SetValue<string>("$playerName", value);
+    }
+
 }
