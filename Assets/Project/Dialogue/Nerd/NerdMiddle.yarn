@@ -70,16 +70,16 @@ Damn it! You think. Mission is compromised; someone has seen you with the target
             You note that the target seems like a different person when talking to B.
 
         ->What are you doing here?
-        B:My friend is the director
-        ->Cool!
-            You try thinking of a different question to ask 
-            B:What do you do for the company?
+            B:My friend is the director
+            ->Cool!
+                You try thinking of a different question to ask 
+                B:What do you do for the company?
 
-            ->Finance
-            ->I work with numbers
-            ->I- I work there
+                ->Finance
+                ->I work with numbers
+                ->I- I work there
 
-            B:Interesting
+                B:Interesting
 
     ->...
         B:hmm 
@@ -107,7 +107,7 @@ Damn it! You think. Mission is compromised; someone has seen you with the target
         Its kind of unnerving…
 
     ->...
-    B:hmm 
+        B:hmm 
         B:Who's this?
 
         {$target}:This is the (insert player name). We met at the company party last night 
@@ -116,7 +116,7 @@ Damn it! You think. Mission is compromised; someone has seen you with the target
         ->I work with numbers
         ->I- I work there
 
-        B:Interesting
+    B:Interesting
 
 B: Anyway, , I’ll let you get back to it. Have fun on your date!
 
