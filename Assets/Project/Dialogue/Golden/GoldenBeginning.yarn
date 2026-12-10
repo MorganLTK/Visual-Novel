@@ -66,19 +66,20 @@ The target grabs your hand and pulls herself up. You notice her outfit has all t
     -> Not particularly, her type of music isn’t my thing.
         AAHH you must listen to her at least once!!! She is SOOO good! Her song ‘In Chanter’ is one of my favs!
         Her chatter and bubbly personality made it easy to forget that she was your target, not your friend. She starts to disappear into the crowd.
-        -> WAIT
-            She pauses and turns around
-            ->You wanna go for coffee?
-                Lily: Oh I LOVE coffee, it surprising doesn’t affect me and kind of make me sleepy but I love the taste anyway, well only after I add like 10 pumps of vanilla to it. I know this one cafe where you can go crazy customizing your drink!
-            ->Theres a nice park nearby
-                Lily: Oh parks are fun! I’d love to go but which park did you have in mind? I’m 	kinda banned from a few… Maybe more than a few actually haha…
-                ->ummmm
-                    Lily: Wait there's this really good cafe nearby!
-                    -> Yes!
-            ->Theres a cool theatre nearby
-                The target gives you a weird look
-                Lily: “I’ll be honest; the theatre isn’t really my thing. None of the shows interest me, and even if they did, I find it tough to stay seated for a long time. But there is this cafe near the theatre we can go to! They just opened and I’ve been wanting to try this one drink!
-                    -> Yes!
+
+-> WAIT
+    She pauses and turns around
+    ->You wanna go for coffee?
+        Lily: Oh I LOVE coffee, it surprising doesn’t affect me and kind of make me sleepy but I love the taste anyway, well only after I add like 10 pumps of vanilla to it. I know this one cafe where you can go crazy customizing your drink!
+    ->Theres a nice park nearby
+        Lily: Oh parks are fun! I’d love to go but which park did you have in mind? I’m 	kinda banned from a few… Maybe more than a few actually haha…
+        ->ummmm
+            Lily: Wait there's this really good cafe nearby!
+            -> Yes!
+    ->Theres a cool theatre nearby
+        The target gives you a weird look
+        Lily: “I’ll be honest; the theatre isn’t really my thing. None of the shows interest me, and even if they did, I find it tough to stay seated for a long time. But there is this cafe near the theatre we can go to! They just opened and I’ve been wanting to try this one drink!
+            -> Yes!
 <<fade_out ScreenEffects>>
 <<jump GoldenMiddle>>
 ===
