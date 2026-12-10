@@ -13,6 +13,10 @@ Tyson: Sure! There's a great casual restaurant nearby.
 ->Lead the way!
 On the way to the restaurant, you spot an alley
 <i> Good to know... </i>
+
+<<fade_out ScreenEffects>>
+<<fade_in ScreenEffects>>
+
 You arrive at a dim lit restaurant; Tyson was right when they said this place was casual. 
 The restaurant has dimmed lighting and a calm setting. The place itself isn’t busy and has nice jazz music playing.  
 You glance at your watch.
@@ -42,6 +46,10 @@ Tyson: It was a breath of fresh air bumping into you. I wasn't something broken 
 Suddenly, the food arrives. You and Tyson chat while eating. After you're done, you pay the bill and leave the restaurant.
 -> There's a short cut through this alley if you wanna take it.
 Tyson: Sure.
+
+<<fade_out ScreenEffects>>
+<<fade_in ScreenEffects>>
+
 Your heart starts pounding and your gut sinks as you walk through the alley.
 <i> Why is this so hard? The mission will be over soon.</i> 
 <i> Should I really go through with this? </i>
@@ -56,36 +64,55 @@ Your hand moves to the dagger instinctually.
     shame buries itself in your gut. 
     ->I'm sorry
         He doesn’t have time to react before you stab your dagger into the side of his throat. His eyes widen in shock; a single gurgle is the only sound he makes before he falls limp onto the alley stone.
+        <<shake ScreenEffects 40 0.4>>
+        <<exit Tyson right>>
         You stand there for a moment, watching the blood pool around her.  
         <<if !$friendApproves >>
-        Suddenly you hear shouts, looking around you see multiple figures running toward you.  
-        Unkown: Tyson!
-        In your distraction someone comes up behind you and knocks you to the ground.  
-        Officer: Stop. You're under arrest.
-        ->Fight
-            You shift your arms out of the way and elbow the figure pinning you down. You scramble to your feet and scan frantically looking for an exit, but you're surrounded.  
-            B: Give it up...
-            You hear multiple clicks of guns all around you. 
-            <i>No way out</i>
-            You sigh defeated as you bring your hands up. 
-            B: How could you? I never trusted you since the beginning, but I never imagined you would do something like this. If only I had acted sooner...
-            B turns and walks away as guards grab your hands and pin them behind you. The last thing you see before you're hauled off is B laying a white sheet over the target.  
-        ->Give Up
-            Guilt rips through you, you raise your hands in defeat, you feel your hands pull behind you and get locked together. 
-            You are lead away from the scene, with one last look behind you see is B laying a white sheet over the target.    
+            Suddenly you hear shouts, looking around you see multiple figures running toward you.  
+            Unkown: Tyson!
+            <<enter B right>>
+            <<move B right>>
+            In your distraction someone comes up behind you and knocks you to the ground.  
+            <<shake ScreenEffects 30 0.4>>
+            Officer: Stop. You're under arrest.
+            ->Fight
+                You shift your arms out of the way and elbow the figure pinning you down. You scramble to your feet and scan frantically looking for an exit, but you're surrounded.  
+                B: Give it up...
+                You hear multiple clicks of guns all around you. 
+                <i>No way out</i>
+                You sigh defeated as you bring your hands up. 
+                B: How could you? I never trusted you since the beginning, but I never imagined you would do something like this. If only I had acted sooner...
+                B turns and walks away as guards grab your hands and pin them behind you.
+                The last thing you see before you're hauled off is B laying a white sheet over the target.  
+                <<exit B right>>
+                <<fade_out ScreenEffects>>
+            ->Give Up
+                Guilt rips through you, you raise your hands in defeat, you feel your hands pull behind you and get locked together. 
+                You are lead away from the scene, with one last look behind you see is B laying a white sheet over the target.
+                <<fade_out ScreenEffects>>
         <<endif>>
         <<if $friendApproves>>
             You gaze up into the sky, bottling up your emotions. You are a weapon, and you always will be.
             You look at the dead target, and search for a spot to hide the body.
+            
+            <<fade_out ScreenEffects>>
         <<endif>>
 -> I choose Tyson
-    You let go of the dagger, letting it fall back to its place. You walk closer to him and grab his hand to hold.  
+    You let go of the dagger, letting it fall back to its place. You walk closer to him.
+    <<interact InteractionManager HoldHands>>
+    You grab his hand to hold.
     You: You know, I really related to what you were saying at the restaurant.
     You: I’ve also spent my life trying to please others. Without them I didn’t know what I was, who I was. But you showed me I can be more than that. If you can do it, I can.
     Tyson: Our fate is ours to control, no one can change that.
     You smile, his words bringing comfort to your uneasy soul. 
     You: You're right.
-    You say softly as you walk deep into the night together hand in hand. 
+
+    <<interact InteractionManager Kiss>>
+
+    You say softly as you walk deep into the night together hand in hand.
+
+    <<fade_out ScreenEffects>>
+
 -> Leave the organization
     You: You know, I've lived a similar life to you.
     You: The only thing I thought of was how to be who they wanted me to be, I’ve spent my life confined to their image. These past few days have been my only freedom; you’ve opened my eyes to how we can be more than what others perceived. Thank you.
@@ -95,5 +122,8 @@ Your hand moves to the dagger instinctually.
     You can see the hurt in his eyes when you say it. But you can’t risk being with him any longer. The organization will come for you; your only choice is to run.  
     ->Goodbye
     You say goodbye to Tyson and the life you've had.
+
+    <<exit Tyson right>>
+    <<fade_out ScreenEffects>>
 ===
 
