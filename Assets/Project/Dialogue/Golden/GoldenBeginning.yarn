@@ -54,8 +54,8 @@ The target grabs your hand and pulls herself up. You notice her outfit has all t
     The target says all of this is one breath.
     ->Cool!
         Lily: “I KNOW RIGHT? It’s SOOO annoying, especially when you get that thing at a festival or a different kingdom. Oh, what’s your name by the way? I should’ve asked that first.
-        ->Oh my name is (insertPlayerName) It’s nice to meet you.
-        Lily: Oh that’s a fun name! I’m ___
+        ->Oh my name is {$playerName} It’s nice to meet you.
+        Lily: Oh that’s a fun name! I’m Lily
 ->Glad you're okay
     Lily: Ahhh don’t worry about it, I’m not that fragile! It takes more than a bump to take me down! 
     Lily: If it were the ‘me’ of 5 years ago, then this would have been a different story. 
