@@ -1,4 +1,99 @@
 title: JockEnd
 ---
+The day moves by fast, after walking around the park for hours the two of you start to get hungry.  
+->Wanna go to a food truck?
+    Tyson: Not really feeling it.
+    ->How about a restaurant?
+->Wanna go to a cafe?
+    Tyson: I don't really like cafes
+    ->How about a restaurant?
+->Wanna go to a restaurant?
 
+Tyson: Sure! There's a great casual restaurant nearby.
+->Lead the way!
+On the way to the restaurant, you spot an alley
+<i> Good to know... </i>
+You arrive at a dim lit restaurant; Tyson was right when they said this place was casual. 
+The restaurant has dimmed lighting and a calm setting. The place itself isn’t busy and has nice jazz music playing.  
+You glance at your watch.
+<i> I should wrap this up soon.</i>
+<i> But...</i>
+<i> I thought being on a mission would make me feel something.</i>
+<i> I do feel something, but I haven't been thinking about the mission at all.</i>
+<i> Was I having fun? What is this feeling?</i>
+
+You find a secluded booth in the corner away from wandering eyes. The server comes around and takes your order then leaves.  
+You have noticed over the course of the day; Tyson tends to tilt the left side of his head to you when you're speaking.
+-> Why do you turn your head when I speak?
+-> Are you deaf?
+    Tyson: huh?
+    -> You turn your head when I speak
+->I’ve noticed that you turn your head when I'm speaking
+
+Tyson: Oh, umm. I didn’t realize I was doing that, I'm deaf in my right ear
+Tyson: A few years ago, I was on track to be a star Floofle player. Everyone expected big things from me. However, one game I hit my head hard and lost my hearing on the right side. I wasn't able to hear my team properly. The big career everyone saw me for broke apart...
+<i> I've had a fair share of injuries, but nothing permanent.</i>
+Tyson: At first, I thought my life was over. I noticed that fewer and fewer people wanted to be around me. But, noticing that helped me realize that people only liked me as the 'Big Strong Floofle Guy'.
+Tyson: So, in a way, I'm thankful for what happened. Because without status, people see me for me. And without expectations, I can live more freely.
+<i>If I left the ring, would any of them care..? If I wasn't raised by them, who could I have been? </i>
+Tyson: After the incident, I was cast aside by everyone I knew. I went to school to study marketing and management to build something new for myself. But the people who recognized me still saw me as the broken Floofle star.
+<i> The desire to be valued is what drove me to do this in the first place. I wanted to prove myself.</i>
+Tyson: It was a breath of fresh air bumping into you. I wasn't something broken in your eyes.
+Suddenly, the food arrives. You and Tyson chat while eating. After you're done, you pay the bill and leave the restaurant.
+-> There's a short cut through this alley if you wanna take it.
+Tyson: Sure.
+Your heart starts pounding and your gut sinks as you walk through the alley.
+<i> Why is this so hard? The mission will be over soon.</i> 
+<i> Should I really go through with this? </i>
+<i> Do I care about pleasing the organization?</i>
+Tyson moves in front of you, facing down the alley
+Your hand moves to the dagger instinctually. 
+<i> What do I do?</i>
+->Kill your target
+    Your heart hardens, mind made up.
+    You start to step closer to the target grabbing your dagger from behind your back.
+    Heart hammering in your chest, you move closer to her.
+    shame buries itself in your gut. 
+    ->I'm sorry
+        He doesn’t have time to react before you stab your dagger into the side of his throat. His eyes widen in shock; a single gurgle is the only sound he makes before he falls limp onto the alley stone.
+        You stand there for a moment, watching the blood pool around her.  
+        <<if !$friendApproves >>
+        Suddenly you hear shouts, looking around you see multiple figures running toward you.  
+        Unkown: Tyson!
+        In your distraction someone comes up behind you and knocks you to the ground.  
+        Officer: Stop. You're under arrest.
+        ->Fight
+            You shift your arms out of the way and elbow the figure pinning you down. You scramble to your feet and scan frantically looking for an exit, but you're surrounded.  
+            B: Give it up...
+            You hear multiple clicks of guns all around you. 
+            <i>No way out</i>
+            You sigh defeated as you bring your hands up. 
+            B: How could you? I never trusted you since the beginning, but I never imagined you would do something like this. If only I had acted sooner...
+            B turns and walks away as guards grab your hands and pin them behind you. The last thing you see before you're hauled off is B laying a white sheet over the target.  
+        ->Give Up
+            Guilt rips through you, you raise your hands in defeat, you feel your hands pull behind you and get locked together. 
+            You are lead away from the scene, with one last look behind you see is B laying a white sheet over the target.    
+        <<endif>>
+        <<if $friendApproves>>
+            You gaze up into the sky, bottling up your emotions. You are a weapon, and you always will be.
+            You look at the dead target, and search for a spot to hide the body.
+        <<endif>>
+-> I choose Tyson
+    You let go of the dagger, letting it fall back to its place. You walk closer to him and grab his hand to hold.  
+    You: You know, I really related to what you were saying at the restaurant.
+    You: I’ve also spent my life trying to please others. Without them I didn’t know what I was, who I was. But you showed me I can be more than that. If you can do it, I can.
+    Tyson: Our fate is ours to control, no one can change that.
+    You smile, his words bringing comfort to your uneasy soul. 
+    You: You're right.
+    You say softly as you walk deep into the night together hand in hand. 
+-> Leave the organization
+    You: You know, I've lived a similar life to you.
+    You: The only thing I thought of was how to be who they wanted me to be, I’ve spent my life confined to their image. These past few days have been my only freedom; you’ve opened my eyes to how we can be more than what others perceived. Thank you.
+    You walk together a bit side by side. Eventually you reach your stop.  
+    Tyson: Thank you for today
+    You: Yeah, it was nice. See you around.
+    You can see the hurt in his eyes when you say it. But you can’t risk being with him any longer. The organization will come for you; your only choice is to run.  
+    ->Goodbye
+    You say goodbye to Tyson and the life you've had.
 ===
+
